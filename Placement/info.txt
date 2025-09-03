@@ -1,0 +1,2 @@
+This project is a Spring Boot application developed as part of the Bajaj Hiring Challenge.
+The application runs automatically at startup — no REST controller is required. It integrates with given APIs, processes a given SQL problem, and finally submits the solution using a secure JWT token.
